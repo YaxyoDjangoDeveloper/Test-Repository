@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+""" Valyuta dasturi """
 
 def load_env(env_path: str = ".env") -> None:
     """Load key=value pairs from a .env file into os.environ."""
